@@ -1,4 +1,4 @@
-# Cuadernos interactivos de FVM
+# Cuadernos interactivos
 
 [![DOI](https://zenodo.org/badge/github/1488963163.svg)](https://doi.org/10.5281/zenodo.25017764)
 
