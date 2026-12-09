@@ -1,6 +1,6 @@
 # Cuadernos interactivos de FVM
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/github/1488963163.svg)](https://doi.org/10.5281/zenodo.25017764)
 
 Material docente para la asignatura **Métodos Computacionales en Ingeniería de Fluidos** del Máster Universitario en Ingeniería Industrial (UNED).
 
@@ -33,14 +33,6 @@ jupyter-lite.json            Configuración de la web
 .zenodo.json, CITATION.cff   Metadatos para Zenodo y para citar el material
 ```
 
-## Publicación (solo la primera vez)
-
-1. **Crear el repositorio** en GitHub con el nombre `cuadernos-volumenes-finitos` (público) y subir el contenido de esta carpeta a la rama `main`.
-2. **Activar GitHub Pages:** *Settings → Pages → Build and deployment → Source: GitHub Actions*. En el siguiente push (o ejecutando a mano el workflow en la pestaña *Actions*), la web queda publicada en `https://adolfoest.github.io/cuadernos-volumenes-finitos/`.
-3. **Conectar con Zenodo:** entrar en https://zenodo.org con la cuenta de GitHub, ir a *GitHub* en el menú de usuario y activar el repositorio.
-4. **Crear la versión 1.0.0:** en GitHub, *Releases → Draft a new release*, etiqueta `v1.0.0`. Zenodo archiva automáticamente esa versión y le asigna un DOI.
-5. **Actualizar el DOI:** sustituir `XXXXXXX` en este README y en `content/00_inicio.ipynb` por el número asignado (conviene usar el DOI "concepto", que apunta siempre a la última versión).
-
 Cada nueva *release* genera un DOI de versión nuevo. La web se actualiza sola con cada push a `main`.
 
 ## Uso local (opcional)
@@ -56,7 +48,7 @@ Si modificas un cuaderno, vuelve a ejecutarlo entero y guárdalo con los resulta
 
 ## Cómo citar
 
-Esteban Paz, A. (2026). *Cuadernos interactivos de volúmenes finitos para Métodos Computacionales en Ingeniería de Fluidos* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+Esteban Paz, A. (2026). *Cuadernos interactivos para Métodos Computacionales en Ingeniería de Fluidos* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25017764
 
 ## Licencia
 
