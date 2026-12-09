@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Si utilizas este material, cítalo como se indica a continuación."
+title: "Cuadernos interactivos de volúmenes finitos para Métodos Computacionales en Ingeniería de Fluidos"
+type: software
+version: 1.0.0
+license: CC-BY-4.0
+authors:
+  - family-names: "Esteban Paz"
+    given-names: "Adolfo"
+    affiliation: "Universidad Nacional de Educación a Distancia (UNED)"
+    orcid: "https://orcid.org/0000-0002-3939-4073"
+keywords:
+  - volúmenes finitos
+  - CFD
+  - material docente
+  - JupyterLite
