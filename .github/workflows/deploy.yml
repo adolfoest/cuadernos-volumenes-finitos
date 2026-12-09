@@ -34,6 +34,8 @@ jobs:
           rm -f .jupyterlite.doit.db
           jupyter lite build --contents content --output-dir dist
           mv "${{ runner.temp }}/app" dist/app
+          mkdir -p dist/app/voici/render
+          cp -r dist/extensions dist/app/voici/render/extensions
       - name: Subir el artefacto de Pages
         uses: actions/upload-pages-artifact@v3
         with:
