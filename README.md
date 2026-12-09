@@ -1,4 +1,4 @@
-# Cuadernos interactivos de volúmenes finitos
+# Cuadernos interactivos de FVM
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
 
@@ -6,7 +6,7 @@ Material docente para la asignatura **Métodos Computacionales en Ingeniería de
 
 **▶ Abrir en el navegador:** https://adolfoest.github.io/cuadernos-volumenes-finitos/lab/index.html?path=00_inicio.ipynb
 
-Los cuadernos se ejecutan **completamente en el navegador** con [JupyterLite](https://jupyterlite.readthedocs.io) y [Pyodide](https://pyodide.org): los estudiantes no necesitan instalar Python ni ningún otro programa. Cada cuaderno se puede abrir de dos formas:
+Los cuadernos se ejecutan **completamente en el navegador** con [JupyterLite](https://jupyterlite.readthedocs.io) y [Pyodide](https://pyodide.org): no se necesita instalar Python ni ningún otro programa. Cada cuaderno se puede abrir de dos formas:
 
 - **Vista de aplicación** (Voici): se ejecuta automáticamente al abrir la página y muestra explicaciones, resultados y controles interactivos, sin el código. Ejemplo: `https://adolfoest.github.io/cuadernos-volumenes-finitos/app/voici/render/01_difusion_estacionaria.html`
 - **Cuaderno con código** (JupyterLite): los resultados ya aparecen calculados (se guardan en el propio cuaderno) y el código se puede modificar y volver a ejecutar.
