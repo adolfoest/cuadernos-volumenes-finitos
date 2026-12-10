@@ -1,5 +1,5 @@
 {
-  "title": "Cuadernos interactivos sobre el método de volúmenes finito",
+  "title": "Cuadernos interactivos sobre el método de los volúmenes finitos",
   "upload_type": "lesson",
   "description": "<p>Material docente original para la asignatura <em>Métodos Computacionales en Ingeniería de Fluidos</em> del Máster Universitario en Ingeniería Industrial de la UNED. Contiene cuadernos Jupyter que resuelven paso a paso con el método de los volúmenes finitos los ejemplos de difusión estacionaria (4.1–4.3), convección-difusión (5.1–5.4, esquemas centrado, upwind, híbrido, power-law, QUICK y TVD) y difusión y convección-difusión transitorias (8.1 y 8.3, esquemas explícito, Crank–Nicolson e implícito) del texto base, con gráficas interactivas y comparación con las soluciones exactas. Los cuadernos se ejecutan íntegramente en el navegador mediante JupyterLite y Pyodide, sin instalar software. Complementa el texto base de H. K. Versteeg y W. Malalasekera, <em>An Introduction to Computational Fluid Dynamics: The Finite Volume Method</em> (2.ª ed., 2007).</p>",
   "creators": [
