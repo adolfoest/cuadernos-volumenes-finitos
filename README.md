@@ -1,4 +1,4 @@
-# Cuadernos interactivos MCIF
+# Cuadernos interactivos sobre el método de volúmenes finitos
 
 [![DOI](https://zenodo.org/badge/github/1488963163.svg)](https://doi.org/10.5281/zenodo.25017764)
 
@@ -35,7 +35,7 @@ jupyter-lite.json            Configuración de la web
 
 ## Cómo citar
 
-Esteban, A. (2026). *Cuadernos interactivos para Métodos Computacionales en Ingeniería de Fluidos* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25017764
+Esteban, A. (2026). *Cuadernos interactivos sobre el método de volúmenes finitos* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25017764
 
 ## Licencia
 
