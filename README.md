@@ -1,6 +1,6 @@
 # Cuadernos interactivos sobre el método de los volúmenes finitos
 
-[![DOI](https://zenodo.org/badge/github/1488963163.svg)](https://doi.org/10.5281/zenodo.25017764)
+[![DOI](https://zenodo.org/badge/github/1488963163.svg)](https://doi.org/10.5281/zenodo.25059535)
 
 Material docente para la asignatura **Métodos Computacionales en Ingeniería de Fluidos** del Máster Universitario en Ingeniería Industrial (UNED).
 
@@ -35,7 +35,7 @@ jupyter-lite.json            Configuración de la web
 
 ## Cómo citar
 
-Esteban, A. (2026). *Cuadernos interactivos sobre el método de los volúmenes finitos* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25017764
+Esteban, A. (2026). *Cuadernos interactivos sobre el método de los volúmenes finitos* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25059535
 
 ## Licencia
 
